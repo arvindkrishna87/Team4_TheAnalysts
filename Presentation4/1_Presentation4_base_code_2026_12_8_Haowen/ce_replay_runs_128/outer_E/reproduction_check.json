@@ -1,0 +1,8 @@
+{
+  "dimension": 128,
+  "outer_fold": "E",
+  "original_study": "study",
+  "original_trial": 34,
+  "base_seed": 42,
+  "histories_match": true
+}
