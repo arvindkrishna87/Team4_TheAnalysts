@@ -1,0 +1,103 @@
+{
+  "outer_test_fold": "A",
+  "hparams": {
+    "learning_rate": 2.1766739513958213e-05,
+    "weight_decay": 0.00018247236047455568,
+    "classifier_dropout": 0.32335135340690613,
+    "entropy_lambda": 0.0,
+    "projector_dropout": 0.23512525856494904
+  },
+  "selected_epochs": 3,
+  "mean_val_at_selected": 0.5915518557830226,
+  "val_at_selected": {
+    "B": 0.6225433711494719,
+    "C": 0.5832018624622743,
+    "D": 0.5907020911219574,
+    "E": 0.5697600983983868
+  },
+  "refit_class_weights": {
+    "benign": 1.4107142857142858,
+    "high_grade": 0.7745098039215687,
+    "n_benign": 28,
+    "n_high": 51
+  },
+  "widened": 1,
+  "bounds_used": {
+    "learning_rate": [
+      1e-05,
+      0.01
+    ],
+    "weight_decay": [
+      1e-05,
+      1000.0
+    ],
+    "entropy_lambda": [
+      0.001,
+      1.0
+    ],
+    "classifier_dropout": [
+      0.0,
+      0.5
+    ],
+    "projector_dropout": [
+      0.0,
+      0.5
+    ]
+  },
+  "boundary_notes": [
+    "learning_rate=0.000988614 is within the upper 5% of [1e-05, 0.001]; upper bound becomes 0.01",
+    "weight_decay=0 is an allowed search point, not an edge",
+    "entropy_lambda=0 is an allowed search point, not an edge"
+  ],
+  "still_on_expandable_edge": 0,
+  "final_edge_notes": [
+    "entropy_lambda=0 is an allowed search point, not an edge"
+  ],
+  "reported_epoch": 3,
+  "refit_train_loss_per_epoch": [
+    0.685841709752626,
+    0.6176241089271594,
+    0.5715608227102063
+  ],
+  "refit_test_loss_per_epoch": [
+    0.6520416061956804,
+    0.6190873007852953,
+    0.5825092108040065
+  ],
+  "refit_lr_schedule": [
+    2.1766739513958213e-05,
+    2.1766739513958213e-05,
+    2.1766739513958213e-05
+  ],
+  "inner_lr_histories": [
+    [
+      2.1766739513958213e-05,
+      2.1766739513958213e-05,
+      2.1766739513958213e-05
+    ],
+    [
+      2.1766739513958213e-05,
+      2.1766739513958213e-05,
+      2.1766739513958213e-05
+    ],
+    [
+      2.1766739513958213e-05,
+      2.1766739513958213e-05,
+      2.1766739513958213e-05
+    ],
+    [
+      2.1766739513958213e-05,
+      2.1766739513958213e-05,
+      2.1766739513958213e-05
+    ]
+  ],
+  "test_group_loaded_after_refit": 1,
+  "metrics": {
+    "accuracy": 0.8,
+    "benign_recall": 0.8571428571428571,
+    "high_grade_recall": 0.7692307692307693
+  },
+  "checkpoint": "Analyst_Choice1_Ensembling/results/benchmark/outer_A/refit.pth",
+  "predictions": "Analyst_Choice1_Ensembling/results/benchmark/outer_A/predictions.csv",
+  "refit_curves": "Analyst_Choice1_Ensembling/results/benchmark/outer_A/refit_curves.npz"
+}
